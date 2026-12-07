@@ -12,6 +12,7 @@ Add a space at the begining of the Description to omit the script from git_downl
 | Script name   | Description   |
 | ------------- |:-------------:|
 |[GitHub Script Downloader](git_download)|Downloads python scripts located on this page directly to your switch.|
+|[EXTR LLDP Civic Location](LLDP-MED_civic_location_LCI)|Turns a street address into EXOS LLDP-MED civic location commands.|
 |[Automatic Backup](autofsbackuppy)|Runs automated back up on all scripts, including configuration, policy and scripts.|
 |[Clean Switch](cleanswitch)|Provides a method of deleting all configuration parameters and files from an EXOS switch.|
 |[Config Diff](conf_diff)|Script to compare the current running config with the last saved configuration|
